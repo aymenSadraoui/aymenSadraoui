@@ -36,27 +36,33 @@ BG, BORDER, TITLE, TEXT, MUTED = (
     "#64748b",
 )
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
-FALLBACK_COLOR = "#8b949e"
+
+# Language colours chosen for the light card background (BG = #f8fafc):
+# every colour has >= 3:1 contrast against it, except JavaScript (2.8:1, an
+# amber kept recognisable). Hues are spread so languages that often sit next
+# to each other in the bar (Python / Jupyter / Shell) are easy to tell apart.
+FALLBACK_COLOR = "#7C8794"
 LANG_COLORS = {
-    "Python": "#3572A5",
-    "Jupyter Notebook": "#DA5B0B",
-    "JavaScript": "#f1e05a",
-    "TypeScript": "#3178c6",
-    "Shell": "#89e051",
-    "Dockerfile": "#384d54",
-    "C++": "#f34b7d",
-    "C": "#555555",
-    "Java": "#b07219",
-    "HTML": "#e34c26",
-    "CSS": "#563d7c",
-    "R": "#198CE7",
-    "MATLAB": "#e16737",
-    "Go": "#00ADD8",
-    "Rust": "#dea584",
-    "SQL": "#e38c00",
-    "justfile": "#427819",
+    "Python": "#3B6EA8",
+    "Jupyter Notebook": "#EA6A0A",
+    "JavaScript": "#CA8A04",
+    "TypeScript": "#4F46E5",
+    "Shell": "#16A34A",
+    "Dockerfile": "#0891B2",
+    "C++": "#DB2777",
+    "C": "#1E293B",
+    "Java": "#78350F",
+    "HTML": "#DC2626",
+    "CSS": "#C026D3",
+    "R": "#0D9488",
+    "MATLAB": "#9F1239",
+    "Go": "#0284C7",
+    "Rust": "#C2703D",
+    "SQL": "#4D7C0F",
+    "Just": "#78716C",
+    "TeX": "#7C3AED",
 }
-SKIPPED_LANGS = {"HTML", "CSS", "Jupyter Notebook"}
+SKIPPED_LANGS = {}
 
 CONTRIB_FIELDS = (
     "totalCommitContributions totalPullRequestContributions "
@@ -224,6 +230,7 @@ def overview_svg(d):
             f'<text x="446" y="{y}" text-anchor="end" font-family="{FONT}" font-size="14" '
             f'font-weight="600" fill="{TEXT}">{escape(str(value))}</text>'
         )
+
     height = top + len(rows) * row_h + 14
     return _frame(470, height, f"{d['name']}'s GitHub stats", subtitle, body)
 
@@ -237,7 +244,8 @@ def languages_svg(d, limit=8):
     for name, size in top:
         w = bar_w * size / total
         color = LANG_COLORS.get(name, FALLBACK_COLOR)
-        body += f'<rect x="{x:.1f}" y="{bar_y}" width="{w:.1f}" height="10" fill="{color}"/>'
+        # Thin stroke in the card colour keeps neighbouring segments separated.
+        body += f'<rect x="{x:.1f}" y="{bar_y}" width="{w:.1f}" height="10" fill="{color}" stroke="{BG}" stroke-width="1"/>'
         x += w
     body = f'<clipPath id="r"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="10" rx="5"/></clipPath><g clip-path="url(#r)">{body}</g>'
     for i, (name, size) in enumerate(top):
