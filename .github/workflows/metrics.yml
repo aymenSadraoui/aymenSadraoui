@@ -39,6 +39,7 @@ jobs:
         run: python scripts/generate_stats.py "${{ github.repository_owner }}" assets
 
       - name: Commit if changed
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -47,7 +48,7 @@ jobs:
             echo "No changes."
           else
             git commit -m "chore: update profile stats [skip ci]"
-            git push
+            git push origin "HEAD:${{ github.ref_name }}"
           fi
 
   snake:
@@ -63,6 +64,7 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
 
       - name: Publish to the "output" branch
+        if: github.event_name != 'pull_request'
         uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output
