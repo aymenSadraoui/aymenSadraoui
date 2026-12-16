@@ -62,7 +62,7 @@ LANG_COLORS = {
     "Just": "#78716C",
     "TeX": "#7C3AED",
 }
-SKIPPED_LANGS = {}
+SKIPPED_LANGS = {"Jupyter Notebook"}
 
 CONTRIB_FIELDS = (
     "totalCommitContributions totalPullRequestContributions "
