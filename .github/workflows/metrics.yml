@@ -2,14 +2,15 @@ name: Update profile stats
 
 on:
   schedule:
-    - cron: "17 3 * * *" # every day at 03:17 UTC
+    - cron: "19 19 * * *" # every day at 19:19 UTC
   workflow_dispatch: # manual run from the Actions tab
   push:
     branches: [main]
-  pull_request:
-    branches:
-      - main
-      - master
+    paths:
+      - ".github/workflows/metrics.yml"
+      - "scripts/generate_stats.py"
+  pull_request: # dry run only: generates the cards, never commits or publishes
+    branches: [main]
     paths:
       - ".github/workflows/metrics.yml"
       - "scripts/generate_stats.py"
