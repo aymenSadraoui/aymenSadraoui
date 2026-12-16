@@ -193,9 +193,9 @@ def overview_svg(d):
     c = d["contributions"]
     rows = [
         ("Public repositories", d["public_repos"]),
-        ("Stars received", d["stars"]),
-        ("Forks", d["forks"]),
-        ("Followers", d["followers"]),
+        # ("Stars received", d["stars"]),
+        # ("Forks", d["forks"]),
+        # ("Followers", d["followers"]),
         ("On GitHub since", d["since"]),
     ]
     subtitle = ""
@@ -204,10 +204,10 @@ def overview_svg(d):
         head = [
             ("Contributions", c["total"]),
             ("Commits", c["commits"]),
-            ("Pull requests opened", c["prs"]),
+            # ("Pull requests opened", c["prs"]),
             ("Pull requests merged", c["merged_prs"]),
-            ("Issues opened", c["issues"]),
-            ("Code reviews", c["reviews"]),
+            # ("Issues opened", c["issues"]),
+            # ("Code reviews", c["reviews"]),
         ]
         if c.get("private"):
             head.append(("Private contributions (anonymous)", c["private"]))
