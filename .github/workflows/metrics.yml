@@ -6,6 +6,10 @@ on:
   workflow_dispatch: # manual run from the Actions tab
   push:
     branches: [main]
+  pull_request:
+    branches:
+      - main
+      - master
     paths:
       - ".github/workflows/metrics.yml"
       - "scripts/generate_stats.py"

@@ -4,53 +4,29 @@
 <p align="center">
   <a href="https://linkedin.com/in/aymen-sadraoui-ph-d-abb571288"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"></a>
   <a href="mailto:aymensadraoui1919@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=OHURXa0AAAAJ&hl=en" target="_blank" rel="noreferrer" aria-label="Google Scholar" title="Google Scholar"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&logoColor=white"></a>
   <img alt="Location: Paris, France" src="https://img.shields.io/badge/Paris,%20France-0A66C2?logo=googlemaps&logoColor=white">
-  <!-- TODO: add Google Scholar / ORCID, personal site and CV (PDF) badges once you have the URLs -->
 </p>
 
 ---
 
 ## 👋 About me
 
-I turn research-grade machine learning into reliable, monitored systems. I hold a **PhD in Machine Learning and Artificial Intelligence** from CentraleSupélec, Université Paris-Saclay, where my thesis focused on computational histopathology of hepatocellular carcinoma. I am also an engineer from École Polytechnique de Tunisie.
+I am a Data Scientist and ML Engineer with a **PhD in Artificial Intelligence** from CentraleSupélec, Université Paris-Saclay. My background is in medical image analysis: I have designed and deployed deep learning models and scalable data pipelines for high-dimensional, multimodal data, from gigapixel histopathology slides to radiology scans.
 
 Today I work as a **Data Scientist & ML Engineer at Deemea**, building medical-imaging pipelines (DICOM/PACS ingestion, quality control, segmentation and classification models) and shipping them as containerized services. Before that, I designed deep learning models for high-dimensional, multimodal data, from gigapixel histopathology slides to radiology scans.
 
-The methods are domain-agnostic: computer vision, representation learning, data engineering, MLOps and rigorous model evaluation. I am looking for teams that need all of them in one person.
-
-<!-- TODO: add 2-3 concrete numbers (slides processed, AUC gain, latency, speed-up, cost saved). Numbers are what recruiters remember. -->
+My core toolkit in **representation learning**, **scalable data engineering**, and **MLOps** is completely domain-agnostic. I'm looking to join a team that needs a single owner capable of bridging research rigor with production-grade ML engineering.
 
 | | |
 |---|---|
-| 🔭 **Working on** | **[PaperLens](https://github.com/aymenSadraoui/PaperLens)**: extracting structured, evidence-checked summaries from scientific PDFs (Docling, PyMuPDF, Pydantic, LLMs), plus production imaging pipelines at Deemea |
+| 🔭 **Working on** | End-to-end data ingestion and processing pipelines, and deep learning models for quality control, segmentation, and classification, deployed as containerized services in production |
 | 🌱 **Learning** | Data engineering (orchestration, SQL at depth, dbt, Spark) and cloud deployment: moving models from prototype to monitored, scalable production systems |
 | 🔎 **Looking for** | **ML Engineer / AI Engineer** roles in computer vision and MLOps. Also open to **Data Scientist** and **Data Engineer** roles |
 | 🤝 **Open to collaborate on** | Applied AI and computer vision in any sector, few-shot learning and learning from limited labeled data, research that turns advanced methods into reliable products |
 | 💬 **Ask me about** | Deep learning and computer vision, production-grade data pipelines, MLOps best practices, structured extraction with LLMs, turning optimization algorithms into neural networks, moving from academic research to industry |
 | 🗣️ **Languages** | English (fluent), French (fluent), Arabic (native) |
 | ⚡ **Distinction** | 🥇 1st place out of 256 teams, Lung Transplant Rejection data challenge (Hôpital Foch &amp; Health Data Hub, 2024) |
-
----
-
-## 🚀 Selected projects
-
-| Project | What it does | Stack | Status |
-|---|---|---|---|
-| **[PaperLens](https://github.com/aymenSadraoui/PaperLens)** | Turns a scientific PDF into a structured card (motivation, datasets, contributions, methods, results, limitations, conclusions), where each item carries a quote from the paper and a verification status | Python, Docling, PyMuPDF, Pydantic, uv, pytest, GitHub Actions | 🚧 In progress |
-
-<!--
-TODO: add 3-5 more rows. Suggested lines (replace with your real repos):
-| **MNIST MLOps** | End-to-end pipeline: training, MLflow tracking, Docker, CI, drift monitoring | ... |
-| **<histopathology project>** | Reproducible demo on a public dataset (TCGA / Camelyon) | PyTorch, ... |
-| **<data engineering project>** | Scheduled ingestion, transformation, quality checks, dashboard | Airflow, dbt, PostgreSQL, ... |
-Then pin the same repos on your profile.
--->
-
----
-
-## 📚 Publications
-
-<!-- TODO: list 2-4 key papers (title, venue, year, link), or link to Google Scholar. A PhD without visible publications is the biggest missing signal on this page. -->
 
 ---
 
@@ -85,9 +61,7 @@ Then pin the same repos on your profile.
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
-**Also:** medical imaging (DICOM, PACS) · ETL/ELT pipelines · model calibration · data-drift detection · out-of-distribution generalization · LLM-based structured extraction · CI/CD · testing with pytest
-
-**Currently learning:** SQL and PostgreSQL in depth · Airflow / Dagster · dbt · Spark / PySpark · one major cloud (AWS, GCP or Azure) · Kubernetes · Terraform
+**Also:** medical imaging (DICOM, PACS) · ETL/ELT pipelines · model calibration · data-drift detection · out-of-distribution generalization · CI/CD
 
 ---
 
